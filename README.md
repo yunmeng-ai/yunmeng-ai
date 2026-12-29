@@ -6,7 +6,7 @@
 
 **[图书馆智能服务机器人](https://github.com/yunmeng-ai/smart-library-robot)**　`Python` `PySide6` `STM32`
 
-从书名查到书架后，如果通道临时被挡住，机器人要多走几步？在模拟地图里，最短路从 2 步变成 4 步，障碍移除后又回到 2 步。另用 [100 张随机地图对照 A* 和 BFS](https://github.com/yunmeng-ai/smart-library-robot/blob/main/tests/test_offline.py#L53-L77)，检查路径长度和可达性。
+从书名查到书架后，如果通道临时被挡住，机器人要多走几步？在模拟地图里，最短路从 2 步变成 4 步，障碍移除后又回到 2 步。另用 [多张随机地图对照 A* 和 BFS](https://github.com/yunmeng-ai/smart-library-robot/blob/main/tests/test_offline.py#L53-L77)，检查路径长度和可达性。
 
 **[羽毛球教练预约平台](https://github.com/yunmeng-ai/badminton-coach-platform)**　`Next.js` `NestJS` `Prisma` `PostgreSQL`
 
